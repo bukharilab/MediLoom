@@ -1,6 +1,5 @@
 <p align="center"><img src="logo.svg" width="630" alt="MediLoom — Bukhari Lab"></p>
 
-<h1 align="center">MediLoom</h1>
 <h3 align="center">Accelerating Medical Knowledge Discovery through Automated Knowledge Graph Generation and Enrichment</h3>
 <p align="center"><strong>Medical Knowledge Graph Automation (M-KGA)</strong><br>Project by <a href="https://bukharilab.org/">Bukhari Lab</a> / HikLab</p>
 <p align="center"><a href="https://arxiv.org/abs/2405.02321"><img src="https://img.shields.io/badge/arXiv-2405.02321-b31b1b?style=for-the-badge" alt="arXiv paper"></a> <a href="https://huggingface.co/spaces/BukhariLab/MediLoom"><img src="https://img.shields.io/badge/Hugging_Face-Interactive_Project-DAA520?style=for-the-badge" alt="Hugging Face project"></a> <a href="https://bukharilab.org/"><img src="https://img.shields.io/badge/Bukhari_Lab-Research-087d79?style=for-the-badge" alt="Bukhari Lab"></a></p>
