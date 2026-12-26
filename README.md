@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.svg" width="630" alt="MediLoom — Bukhari Lab"></p>
+
 <h1 align="center">MediLoom</h1>
 <h3 align="center">Accelerating Medical Knowledge Discovery through Automated Knowledge Graph Generation and Enrichment</h3>
 <p align="center"><strong>Medical Knowledge Graph Automation (M-KGA)</strong><br>Project by <a href="https://bukharilab.org/">Bukhari Lab</a> / HikLab</p>
