@@ -1,102 +1,90 @@
+<h1 align="center">MediLoom</h1>
+<h3 align="center">Accelerating Medical Knowledge Discovery through Automated Knowledge Graph Generation and Enrichment</h3>
+<p align="center"><strong>Medical Knowledge Graph Automation (M-KGA)</strong><br>Project by <a href="https://bukharilab.org/">Bukhari Lab</a> / HikLab</p>
+<p align="center"><a href="https://arxiv.org/abs/2405.02321"><img src="https://img.shields.io/badge/arXiv-2405.02321-b31b1b?style=for-the-badge" alt="arXiv paper"></a> <a href="https://huggingface.co/spaces/BukhariLab/MediLoom"><img src="https://img.shields.io/badge/Hugging_Face-Interactive_Project-DAA520?style=for-the-badge" alt="Hugging Face project"></a> <a href="https://bukharilab.org/"><img src="https://img.shields.io/badge/Bukhari_Lab-Research-087d79?style=for-the-badge" alt="Bukhari Lab"></a></p>
+<p align="center">Mutahira Khalid · Raihana Rahman · Asim Abbas · Sushama Kumari · Iram Wajahat · Syed Ahmad Chan Bukhari</p>
 
-# 🧬 MediLoom: Accelerating Medical Knowledge Discovery through Automated Knowledge Graph Generation and Enrichment 
+## Overview
 
-## 📌 Overview
-Knowledge Graphs (KGs) are essential for structuring and organizing biomedical knowledge, yet challenges remain in automating their construction and ensuring completeness. Existing approaches often result in fragmented graphs with missing semantic connections.
+Biomedical knowledge graphs often leave gaps in semantic connectivity. MediLoom implements the research direction described as Medical Knowledge Graph Automation (M-KGA): ontology-driven graph construction and embedding-based proposals for missing relationships. The manuscript introduces both node-based and cluster-based enrichment strategies.
 
-This project introduces **Medical Knowledge Graph Automation (M-KGA)** — a novel framework that automates KG generation and enrichment using biomedical ontologies and embedding-based inference to uncover hidden relationships.
+**Explore:** [interactive research showcase on Hugging Face](https://huggingface.co/spaces/BukhariLab/MediLoom) · [arXiv manuscript](https://arxiv.org/abs/2405.02321) · [PDF with original research figures](https://arxiv.org/pdf/2405.02321)
 
----
+The Hugging Face Space is an educational illustration of the two enrichment strategies, not a deployed M-KGA inference service.
 
-## 🎥 (Optional Demo Section)
-_Add your demo video link here if available._
+## Framework
 
----
 
-## 👨‍🔬 Authors
-- **Mutahira Khalid** (TIB – Leibniz Information Centre for Science and Technology, Germany)
-- **Raihana Rahman** (Harvard University, USA)
-- **Asim Abbas** (University of Birmingham, UK)
-- **Sushama Kumari** (Amazon, USA)
-- **Iram Wajahat** (St. John’s University, USA)
-- **Syed Ahmad Chan Bukhari*** (St. John’s University, USA)
+a. Medical concepts from user-provided biomedical terms or authorized data sources.  
+b. Ontology mapping and semantic enrichment using BioPortal.  
+c. Construct the graph and represent concepts through pre-trained embeddings.  
+d. Explore candidate links using node-based and cluster-based methods.  
+e. Inspect graph enrichment and validate the proposed relations.
 
-📧 *Correspondence: bukharis@stjohns.edu*
 
----
+The following schematic summarizes the method; the original diagrams and evaluation are in the paper:
 
-## 🧩 Key Contributions
-- 🔗 **Automated Knowledge Graph Generation** from user-provided medical concepts
-- 🌐 **Semantic Enrichment via BioPortal Ontologies**
-- 🧠 **Embedding-Based Link Discovery** to identify hidden relationships
-- 📊 Two Novel Approaches:
-  - **Cluster-Based Method** (group-level inference)
-  - **Node-Based Method** (fine-grained connection discovery)
-- ⚡ Improves **connectivity and completeness** of biomedical KGs
 
----
-
-## ⚙️ Methodology
-1. Input medical concepts (from EHRs or other sources)
-2. Ontology mapping using BioPortal
-3. Knowledge graph construction
-4. Graph embedding generation
-5. Hidden link discovery using:
-   - Cluster-based inference
-   - Node-based inference
-6. Graph enrichment and validation
-
----
-
-## 📂 Dataset & Evaluation
-- Evaluated on **100 frequently occurring medical concepts** from Electronic Health Records (EHRs)
-- Demonstrates improved **graph connectivity and semantic richness**
-
----
-
-## 📈 Key Insights
-- Automated KG construction alone is insufficient without enrichment
-- Embedding-based approaches effectively uncover **latent biomedical relationships**
-- Combining ontology-driven and data-driven methods significantly enhances KG quality
-
----
-
-## 🚀 Applications
-- Drug discovery and repurposing
-- Clinical decision support systems
-- Biomedical knowledge integration
-- AI-driven healthcare analytics
-
----
-
-## 🖼️ Framework Overview
-_Figure: M-KGA pipeline illustrating ontology integration and embedding-based enrichment (add diagram here if available)_
-
----
-
-## 🤝 Collaboration & Contact
-For questions, collaborations, or access requests:
-
-📧 **Syed Ahmad Chan Bukhari**  
-Email: bukharis@stjohns.edu
-
----
-
-## 🏷️ Keywords
-Knowledge Graphs, Biomedical AI, Ontologies, BioPortal, Graph Embeddings, Link Prediction, Healthcare Informatics
-
----
-
-## ⭐ Citation
-If you use this work, please cite:
-
-```
-Khalid, M., Rahman, R., Abbas, A., Kumari, S., Wajahat, I., & Bukhari, S.A.C.
-Accelerating Medical Knowledge Discovery through Automated Knowledge Graph Generation and Enrichment (M-KGA)
-arXiv:2405.02321
+```mermaid
+flowchart LR
+A[Medical concepts] --> B[BioPortal mapping]
+B --> C[Ontology-enriched graph]
+C --> D[Embeddings]
+D --> E[Node-based]
+D --> F[Cluster-based]
+E --> G[Candidate links]
+F --> G
+G --> H[Inspection and validation]
 ```
 
----
+## Key contributions
 
-## 🔬 Lab
-Developed under **Bukhari Lab / HikLab**
+| Component | Role |
+|---|---|
+| Automated KG construction | Builds structured biomedical concept networks |
+| Ontology mapping | Links concepts to established semantic resources |
+| Node-based inference | Explores potential connections between individual nodes |
+| Cluster-based inference | Explores additional relationships across related groups |
+| Enrichment and evaluation | Examines improvements in graph connectivity and completeness |
+
+## Evaluation and scope
+
+The paper evaluates M-KGA using 100 frequently occurring medical concepts from electronic health records. It reports promising enrichment results. Candidate edges are hypotheses requiring independent evidence; they should not be interpreted as proven mechanisms, clinical recommendations or drug-repurposing conclusions.
+
+Potential research applications include biomedical knowledge integration, drug discovery and repurposing, and decision-support research. No original EHR records or weight files are published in the Hugging Face Space. Obtain underlying data and ontology resources from their original providers subject to access and redistribution requirements.
+
+## Repository resources
+
+- [IntegratedCode](IntegratedCode/) — integrated research code and related artifacts.
+- [GraphGenerated_neo4j](GraphGenerated_neo4j/) — generated graph materials.
+- [Mutahira_Khalid](Mutahira_Khalid/), [RaihanaRahman](RaihanaRahman/), [Sushama](Sushama/) — contributor-specific research materials.
+- [TaskBreakup](TaskBreakup/) and [LatestIndustryFindings](LatestIndustryFindings/) — development and research documentation.
+
+These directories preserve the existing research materials. Consult the individual files and paper for versions, dependencies and configuration; a verified one-command release is not asserted here.
+
+## Authors
+
+- Mutahira Khalid — TIB – Leibniz Information Centre for Science and Technology, Germany
+- Raihana Rahman — Harvard University, USA
+- Asim Abbas — University of Birmingham, UK
+- Sushama Kumari — Amazon, USA
+- Iram Wajahat — St. John's University, USA
+- Syed Ahmad Chan Bukhari — St. John's University, USA (correspondence: bukharis@stjohns.edu)
+
+## Citation
+
+Khalid, M., Rahman, R., Abbas, A., Kumari, S., Wajahat, I., & Bukhari, S. A. C. (2024). *Accelerating Medical Knowledge Discovery through Automated Knowledge Graph Generation and Enrichment.* arXiv:2405.02321. https://doi.org/10.48550/arXiv.2405.02321
+
+```bibtex
+@misc{khalid2024mediloom,
+  title={Accelerating Medical Knowledge Discovery through Automated Knowledge Graph Generation and Enrichment},
+  author={Khalid, Mutahira and Rahman, Raihana and Abbas, Asim and Kumari, Sushama and Wajahat, Iram and Bukhari, Syed Ahmad Chan},
+  year={2024},
+  eprint={2405.02321},
+  archivePrefix={arXiv},
+  primaryClass={cs.AI},
+  doi={10.48550/arXiv.2405.02321}
+}
+```
+
+**Keywords:** biomedical knowledge graphs, BioPortal, ontologies, embeddings, link prediction, medical informatics.
